@@ -4,6 +4,8 @@
 
 The Constants File is essentially the **Heartbeat** of the application, it is the essential part of AntelopePHP and communicates with the entire filesystem, the file can be found under `config/constants.php` and any changes in that file effects the entire application altogether.
 
+The constants file is available in AntelopePHP 1.0.0
+
 ### .env File Communication
 
 The constants file has a bit of communication with the .env file, just so that some stuff can be setup with the initial application setup.

@@ -6,4 +6,4 @@ AntelopePHP is the name of the Civilian Department Digital System, which is a co
 
 ## Wiki Home
 
-[Constants](http://localhost)
+[Constants](https://github.com/Redbully14/xcs-int/wiki/Constants)

@@ -11,7 +11,6 @@ The constants file has a bit of communication with the .env file, just so that s
 Whenever you see something like this:
 
 ```php
-
 'department' => [
     'department_name' => env('DEPARTMENT_NAME', 'Civilian Operations'),
     'department_short_name' => env('DEPARTMENT_SHORT_NAME', 'Civilians'),
@@ -19,7 +18,6 @@ Whenever you see something like this:
     'department_callsign' => env('DEPARTMENT_CALLSIGN', 'Civilian Number'),
     'department_director' => env('DEPARTMENT_DIRECTOR', 'Ryan S. Civ-1'),
 ],
-
 ```
 
 It means that the config file is calling the .env file, so for that configuration change it in the .env file.
@@ -33,7 +31,6 @@ Rank Groups must remain unchanged, however, for your rank to display on the publ
 A new rank can be added like so:
 
 ```php
-
 /*
 |--------------------------------------------------------------------------
 | Rank Constants
@@ -56,5 +53,4 @@ A new rank can be added like so:
     ],
     ...
 ],
-
 ```

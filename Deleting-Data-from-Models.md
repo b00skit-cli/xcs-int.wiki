@@ -21,7 +21,7 @@ class User extends Authenticatable
 
 Once you've done that in that, all you have to do now is create a migration with the following:
 ```bash
-php artisan make:migration add_soft_deletes_to_user_table — table=notes
+php artisan make:migration add_soft_deletes_to_user_table — table=users
 ```
 ```php
 <?php
